@@ -49,5 +49,5 @@ Flutter: Exploring cross-platform mobile development to expand my frontend reach
 </p>
 
 <p align="center">
-    <i>Badges by <a href="https://github.com/Ileriayo/markdown-badges">Ileriayo</a></i>
+    <i>Badges by <a href="https://github.com/Ileriayo/markdown-badges" target="_blank">Ileriayo</a></i>
 </p>
